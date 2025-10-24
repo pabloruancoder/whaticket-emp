@@ -1,3 +1,5 @@
+console.log("DEBUG JWT_SECRET:", process.env.JWT_SECRET);
+
 export default {
   secret: process.env.JWT_SECRET || "mysecret",
   expiresIn: "15m",
